@@ -1,0 +1,6 @@
+{
+  "name": "StuffToys",
+  "description": "StuffToys - Hugs You'll Never Outgrow. A premium, high-quality e-commerce experience for handcrafted, organic, and collectible plush toys and cuddly companions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
